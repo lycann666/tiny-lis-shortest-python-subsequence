@@ -1,0 +1,3 @@
+[![](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/lycann666/tiny-lis-shortest-python-subsequence/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/lycann666/tiny-lis-shortest-python-subsequence/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
